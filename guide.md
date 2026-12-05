@@ -248,6 +248,21 @@ Watch someone else pick the tool up. Notice where they pause, whether they bypas
 
 This guide covers code, tests, telemetry, engineering memory and local workflows an engineering team controls directly. Technical tools alone cannot protect time for their upkeep or settle who pays for an improvement that benefits another team. Those questions belong to [Organizations that improve with age](https://grove.github.io/engineering-that-compounds/essays/organizations-that-improve-with-age.html).
 
+## Use the guide alongside other engineering approaches
+
+Start with the problem rather than a methodology or a complete set of patterns. The related projects help locate a problem that calls for a particular intervention.
+
+| If the difficulty concerns | Try an existing pattern | Related perspective |
+|---|---|---|
+| A resumed task depends on an outdated decision or missing evidence | [Verified retrieval](./patterns/verified-retrieval.md) | [Adaptive Agentic Software Engineering](https://github.com/grove/adaptive-agentic-software-engineering) |
+| Repeated intervention on an apparently routine change | [Earned delegation](./patterns/earned-delegation.md) | [Designing for delegation](https://grove.github.io/software-that-improves-with-age/essays/designing-for-delegation.html) |
+| An alternative design may preserve guarantees at lower cost | [Differential verification](./patterns/differential-verification.md) | [Self-Steering Software Engineering](https://github.com/grove/self-steering-software-engineering) |
+| Disciplines keep reconstructing the same situation or meaning | [Reusable domain scenarios](./patterns/reusable-domain-scenarios.md) | [Adaptive Value Creation](https://github.com/grove/adaptive-value-creation) |
+| Earlier capabilities might support a different worthwhile investigation | [Capability composition](./patterns/capability-composition.md) | [Compounding Engineering](https://grove.github.io/compounding-engineering/) |
+| A worker follows a procedure without learning why it works | [Investigation to skill](./patterns/investigation-to-skill.md), with a separate human reasoning exercise | [Software Engineering for the AI Age](https://github.com/grove/software-engineering-for-the-ai-age) |
+
+The patterns are optional local interventions, not the mandatory implementation of any external methodology. If the existing practice already addresses the difficulty, keep it. A transfer rehearsal can expose the next weakness; it does not authorize a new permission or establish a general economic benefit.
+
 ## About the sources and examples
 
 The pattern names group established techniques (property testing, Object Mother, differential testing, frozen architecture rules, structured observability, online migrations) and proposed practices such as the retrieval rehearsal. Sources explain the origin of an idea and its limits; a citation does not establish that an investment will pay off in your team.

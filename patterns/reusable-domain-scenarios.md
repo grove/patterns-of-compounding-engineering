@@ -50,6 +50,10 @@ Watch for avoided reconstruction, missing evidence and time spent repairing stal
 
 If the case later helps build a reconciliation experiment, record what carried over and what new work was needed. That connection is a possible compounding mechanism. Sharing the case between disciplines is useful in its own right; it is not proof that later capability development became cheaper.
 
+A shared case can also become stale. If product or the provider changes its decision about payment identity, keep the reviewed source and the applicability of the old example visible rather than rewriting history. Identify the owner of the new commitment and notify people whose active work or evaluation depends on it. A team receiving an earlier copy should be able to discover that it no longer governs that work. A conversation or an existing issue link may suffice; the case need not become a second authoritative requirements store.
+
+Try a different case with a colleague from the receiving discipline. Can they tell which evidence establishes a business obligation, which check establishes implementation behavior, and which question still needs outcome data or an accountable decision? This is a possible interface improvement described by [Adaptive Value Creation](https://github.com/grove/adaptive-value-creation), not evidence of shared value on its own. Retain sensitive source data under existing access controls and use synthetic examples when sharing.
+
 ## Where the idea comes from
 
 Teresa Torres's account of [assumption testing](https://www.producttalk.org/assumption-testing/) connects specific assumptions to evidence and recommends keeping the context, audience, test and result. Her [product discovery overview](https://www.producttalk.org/glossary-discovery-product-discovery/) distinguishes ongoing customer interviewing from testing possible solutions. This pattern applies that discipline to the situations shared between product and engineering.

@@ -65,6 +65,8 @@ A useful trial records the task, where the investigator got stuck, which evidenc
 
 Where appropriate, deliberately introduce a known mistake in an isolated environment and confirm that the check rejects it. If the agent fails to find the check, try [Verified retrieval](./verified-retrieval.md). If it can find it but cannot run it reliably, try a [Capability command](./capability-command.md).
 
+A repeated intervention can be an architectural symptom. If a new discount rule repeatedly requires changing refund logic, compare a small invariant-enforcing boundary with additional instructions, checks or the existing supervised approach. Keep the original delegation agreement and independent acceptance while trying the change on representative tasks. Count migration and upkeep, and inspect whether the responsible engineer can still explain a failure outside the routine case. [Designing for delegation](https://grove.github.io/software-that-improves-with-age/essays/designing-for-delegation.html) explains why architecture and authority must work together; [AASE's assessment guide](https://github.com/grove/adaptive-agentic-software-engineering/blob/main/assessment/README.md) connects the investment to delivery constraints.
+
 ## Stop before the permission boundary moves itself
 
 A project may support unattended work on local previews but need a named owner for a migration. Keep the scope tied to the task. An agent should surface new risks and stop for authority rather than expand its own permissions. For high-stakes or irreversible changes, keep independent acceptance and tested recovery requirements; where those cannot be established, do not delegate execution.

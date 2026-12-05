@@ -85,6 +85,14 @@ If the source team is still required for every decision, the capability has not 
 
 Record setup and support on both sides. The source team's check may save its own time while creating work for the receiver. Use the existing [capability transfer](https://grove.github.io/compounding-engineering/adoption/patterns.html#capability-transfer) practice to agree on ownership and adaptation. A useful independent application establishes transfer. A claim of compounding still needs evidence that earlier work helped build a later capability.
 
+### Rehearse resumption, not only first discovery
+
+If interrupted work or changing commitments have caused trouble, prepare an ordinary task with an existing work-in-progress record and one material change to the authoritative decision. Do not tell the next worker which assumption has changed. Observe whether they reconcile the current outcome, revision, constraints, unresolved work and existing evidence before continuing. If ownership is unclear or another worker may still be changing the same files, they should avoid overlapping mutation until the relevant owner resolves it. A saved session summary is not authority to proceed.
+
+For example, a payment case that used to describe event identity might now be governed by a reviewed provider decision about payment identity. Repeating a successful check on an older revision does not establish the integrated result against that changed contract. Preserve the useful earlier evidence and its scope, identify the affected checks and ask who must decide if the current commitment cannot be established. Do not deliberately modify live obligations to run a rehearsal.
+
+[Adaptive Agentic Software Engineering's context guidance](https://github.com/grove/adaptive-agentic-software-engineering/blob/main/methodology/context-and-memory.md) and [Adaptive Value Creation's coordination mechanisms](https://github.com/grove/adaptive-value-creation/blob/main/adaptive-value-creation.md#4-candidate-coordination-mechanisms) explain the local and cross-disciplinary sides of this problem. Rehearse one such failure when it matters; do not introduce another mandatory handoff form.
+
 ## Keep the rehearsal small
 
 Retain the task, expected observations and the repair beside the knowledge it exercises. Revisit after a relevant decision changes, the entry point moves, or a real user misses the guidance again. Avoid a growing suite of prompts that insists on particular wording or exact file-opening sequences; a different route to sound evidence is fine.
